@@ -25,8 +25,8 @@ import midi_ble as midi
 DEBUG = False
 
 ### IMU SETUP ###
-lsm6 = sensors.IMU(board_type="LSM6", SDA=board.IO44, SCL=board.IO43)
-# lsm6 = sensors.IMU(board_type="LSM6")
+# lsm6 = sensors.IMU(board_type="LSM6", SDA=board.IO44, SCL=board.IO43)
+lsm6 = sensors.IMU(board_type="LSM6")
 # lsm6 = sensors.IMU(board_type="BMI160")
 
 # use led for status monitoring
